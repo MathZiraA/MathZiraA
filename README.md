@@ -1,7 +1,7 @@
 <h1 align="center">Matheus Maciel Ziravello</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FFD9&center=true&vCenter=true&width=720&lines=Estagi%C3%A1rio+de+TI+%40+Compre+%26+Alugue+Agora;Criador+do+FlowGest+%E2%80%94+CRM+SaaS+em+produ%C3%A7%C3%A3o;Redes+%7C+Cloud+%7C+Ciberseguran%C3%A7a;React+%7C+Node.js+%7C+TypeScript+%7C+PostgreSQL;Eng.+de+Software+%40+FIAP+%E2%80%94+2027" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00FFD9&center=true&vCenter=true&width=720&lines=Estagi%C3%A1rio+de+TI+%40+Compre+%26+Alugue+Agora;Redes+%7C+Cloud+%7C+Ciberseguran%C3%A7a;NOC+%26+Observabilidade+%E2%80%94+SennaGuard;React+%7C+Node.js+%7C+TypeScript+%7C+PostgreSQL;Eng.+de+Software+%40+FIAP+%E2%80%94+2027" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -15,7 +15,8 @@
 ## 👨‍💻 Sobre mim
 
 - 💼 **Estagiário de TI** na **Compre & Alugue Agora**: suporte técnico, chamados, rede e acessos. Antes, estagiei na **Tips Tecnologia**.
-- 🚀 **Fundador e desenvolvedor do [FlowGest](https://www.florgestr.com)**, um CRM SaaS em produção para representantes comerciais, feito de ponta a ponta (React, Node.js, TypeScript, PostgreSQL, Docker).
+- 🛰️ Liderei o **[SennaGuard](https://github.com/MathZiraA/SennaGuard)**, meu TCC no SENAI: um NOC que mantém a rede de duas unidades no ar (failover Fibra → Rádio em 3,9 s) e usa IA para investigar incidentes.
+- 🚀 Desenvolvo o **[FlowGest](https://www.florgestr.com)**, um CRM SaaS em produção para representantes comerciais, feito de ponta a ponta (React, Node.js, TypeScript, PostgreSQL, Docker).
 - 🎓 Técnico em **Redes de Computadores** e **Desenvolvimento de Sistemas** no **SENAI São Caetano do Sul (Cyber e IA)**. Em 2027 começo **Engenharia de Software na FIAP**.
 - 🌐 Foco em infraestrutura, cloud, cibersegurança e desenvolvimento de software.
 
@@ -25,13 +26,14 @@
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| **[NOC SENAI (TCC)](https://github.com/MathZiraA/noc-senai-tcc)** | NOC que monitora a redundância Fibra x Rádio com MikroTik/OSPF, cronometra o failover e investiga incidentes com analista de IA; painel SennaGuard com chamados e SLA | Zabbix 7 · Grafana · MikroTik · OSPF · FastAPI · React · Gemini |
+| **[SennaGuard](https://github.com/MathZiraA/SennaGuard)** · TCC | NOC de redundância Fibra x Rádio (MikroTik/OSPF): failover medido em **3,9 s** em bancada real e analista de IA que investiga cada incidente; painel próprio com chamados, SLA e acesso por perfil | Zabbix 7 · Grafana · MikroTik · OSPF · FastAPI · React · Gemini |
+| **[Hermes Sentinel](https://github.com/MathZiraA/Hermes-Sentinel-AIOps)** | AIOps self-hosted para Kubernetes: agentes de IA detectam, investigam e propõem correções, sempre com aprovação humana e memória que aprende | Kubernetes · Python · FastAPI · MCP · React · Helm |
 | **[StockFlow no Kubernetes](https://github.com/MathZiraA/stockflow-kubernetes)** | Microsserviços Java no Kubernetes: deploy sem queda, banco persistente e escala automática de 1 para 3 réplicas sob carga | Kubernetes · HPA · StatefulSet · PVC · Probes · Eureka · MySQL |
 | **[FlowGest](https://www.florgestr.com)** | CRM SaaS em produção: funil de vendas, lembretes, agenda com Google Calendar, pagamentos via Pix e cartão | React · Node.js · TypeScript · PostgreSQL · Docker |
 | **[Jarvis](https://github.com/MathZiraA/jarvis)** | Assistente pessoal por voz em pt-BR com wake word, confirmação verbal e conectores | Node.js · Claude Agent SDK · Web Speech API · systemd |
-| **[TechStock](https://github.com/MathZiraA/Projeto-Final-Redes-3-Semestre-ENTREGA-AWS-AZURE-FINAL)** | Infraestrutura multi-cloud provisionada com Terraform, com relatórios de custo | AWS · Azure · Terraform · RDS · Power BI |
-| **[Segurança de Rede Industrial](https://github.com/MathZiraA/PROJETO-INFRAESTRUTURA-COM-PFSENSE)** | Firewall pfSense separando a rede corporativa (TI) da rede de produção com SCADA (OT) | pfSense · VMs OVF · Segmentação |
-| **[Carrinho Autônomo](https://github.com/MathZiraA/Projeto-Final-Redes-1-SEMESTRE)** | Robô que segue linha e desvia de obstáculos | ESP32 · C++ · Sensores IR e ToF |
+| **[TechStock](https://github.com/MathZiraA/techstock-multicloud)** | Infraestrutura multi-cloud provisionada com Terraform, com relatórios de custo | AWS · Azure · Terraform · RDS · Power BI |
+| **[Segurança de Rede Industrial](https://github.com/MathZiraA/seguranca-rede-industrial-pfsense)** | Firewall pfSense separando a rede corporativa (TI) da rede de produção com SCADA (OT) | pfSense · VMs OVF · Segmentação |
+| **[Carrinho Autônomo](https://github.com/MathZiraA/carrinho-autonomo-esp32)** | Robô que segue linha e desvia de obstáculos | ESP32 · C++ · Sensores IR e ToF |
 
 Mais projetos (Azure, ESXi + Zabbix + Grafana, labs Cisco, IoT) no **[portfólio](https://mathziraa.github.io)**.
 
@@ -77,15 +79,6 @@ Mais projetos (Azure, ESXi + Zabbix + Grafana, labs Cisco, IoT) no **[portfólio
 
 ---
 
-## 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MathZiraA&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=00FFD9&icon_color=00FFD9&text_color=c9d1d9&ring_color=00FFD9" height="160"/>
-  <img src="https://streak-stats.demolab.com?user=MathZiraA&theme=github-dark-blue&hide_border=true&background=0d1117&ring=00FFD9&fire=00FFD9&currStreakLabel=00FFD9&sideLabels=c9d1d9&dates=8b949e" height="160"/>
-</p>
-
-<p align="center">
-  💡 "Infraestrutura forte é base de tudo."
-  <br><br>
-  <img src="https://komarev.com/ghpvc/?username=MathZiraA&style=for-the-badge&color=00FFD9&labelColor=0d1117&label=PROFILE+VIEWS"/>
+  💡 "Se não dá para medir, não está pronto."
 </p>
